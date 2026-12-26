@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hyderabad Weather Desk</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="dashboard">
+    <header class="page-heading">
+      <div>
+        <h1>Hyderabad Weather Desk</h1>
+        <p>Telangana, India</p>
+      </div>
+      <p class="sample-label">Sample data</p>
+    </header>
+
+    <form class="city-search" role="search" aria-label="Search weather by city">
+      <label for="city">Search by city</label>
+      <div class="search-row">
+        <input id="city" name="city" type="search" placeholder="e.g. Hyderabad" disabled>
+        <button type="submit" disabled>Search</button>
+      </div>
+      <p class="search-note">City search will be available when live weather is connected.</p>
+    </form>
+
+    <section class="current-weather" aria-labelledby="current-city">
+      <div class="weather-reading">
+        <div>
+          <p class="time-label">Current weather · 8:00 AM</p>
+          <h2 id="current-city">Hyderabad</h2>
+          <p class="current-temp">24°C</p>
+          <p>Partly cloudy</p>
+        </div>
+        <span class="weather-icon" aria-hidden="true">⛅</span>
+      </div>
+
+      <dl class="weather-details">
+        <div><dt>Wind</dt><dd>11 km/h</dd></div>
+        <div><dt>Humidity</dt><dd>66%</dd></div>
+        <div><dt>Feels like</dt><dd>25°C</dd></div>
+      </dl>
+    </section>
+
+    <aside class="weather-note" aria-label="Sample weather advice">
+      <strong>For the afternoon</strong>
+      <p>Wednesday looks rainy in this sample forecast. Pack an umbrella if you’re heading out.</p>
+    </aside>
+
+    <section aria-labelledby="forecast-title">
+      <header class="forecast-heading">
+        <h2 id="forecast-title">The next 7 days</h2>
+        <p>High / Low in °C</p>
+      </header>
+      <ul class="forecast-row" tabindex="0" aria-labelledby="forecast-title">
+        <li class="forecast-card"><h3>Mon</h3><span aria-hidden="true">⛅</span><p>Partly cloudy</p><p><strong>28°</strong> / 19°</p></li>
+        <li class="forecast-card"><h3>Tue</h3><span aria-hidden="true">☁️</span><p>Cloudy</p><p><strong>27°</strong> / 19°</p></li>
+        <li class="forecast-card"><h3>Wed</h3><span aria-hidden="true">🌧️</span><p>Showers</p><p><strong>25°</strong> / 18°</p></li>
+        <li class="forecast-card"><h3>Thu</h3><span aria-hidden="true">⛅</span><p>Partly cloudy</p><p><strong>27°</strong> / 18°</p></li>
+        <li class="forecast-card"><h3>Fri</h3><span aria-hidden="true">☀️</span><p>Sunny</p><p><strong>29°</strong> / 19°</p></li>
+        <li class="forecast-card"><h3>Sat</h3><span aria-hidden="true">☀️</span><p>Sunny</p><p><strong>30°</strong> / 20°</p></li>
+        <li class="forecast-card"><h3>Sun</h3><span aria-hidden="true">⛅</span><p>Partly cloudy</p><p><strong>29°</strong> / 20°</p></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
