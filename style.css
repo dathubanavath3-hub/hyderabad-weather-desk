@@ -80,7 +80,17 @@ button {
   color: white;
 }
 
-button:disabled { opacity: 0.75; }
+button { cursor: pointer; }
+
+.heading-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.city-search input[aria-invalid="true"] { border-color: #a5322c; }
+.search-note.is-error { color: #8c2924; }
 .search-note { font-size: 0.85rem; }
 
 .current-weather {
