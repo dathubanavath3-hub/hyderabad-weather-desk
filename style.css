@@ -129,14 +129,7 @@ button { cursor: pointer; }
 
 .weather-details dd { font-weight: 650; }
 
-.weather-note {
-  border-left: 0.35rem solid var(--amber);
-  border-radius: 0.35rem;
-  padding: 0.65rem 0.85rem;
-  background: var(--surface);
-}
-
-.weather-note p, .forecast-heading p { font-size: 0.9rem; }
+.forecast-heading p { font-size: 0.9rem; }
 
 .forecast-row {
   display: flex;
@@ -164,3 +157,5 @@ button { cursor: pointer; }
 .forecast-card span { display: block; font-size: 1.5rem; }
 .forecast-card p { color: var(--muted); font-size: 0.85rem; }
 .forecast-card strong { color: var(--ink); }
+
+button:disabled { opacity: 0.65; cursor: default; }

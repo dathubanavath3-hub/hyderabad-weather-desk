@@ -12,21 +12,21 @@
     <header class="page-heading">
       <div>
         <h1>Hyderabad Weather Desk</h1>
-        <p>Telangana, India</p>
+        <p>Live city weather</p>
       </div>
-      <div class="heading-actions"><p class="sample-label">Sample data</p><button id="unit-toggle" type="button">Switch to °F</button></div>
+      <div class="heading-actions"><p class="sample-label" id="data-label">Open-Meteo</p><button id="unit-toggle" type="button">Switch to °F</button></div>
     </header>
 
     <form class="city-search" role="search" aria-label="Search weather by city">
       <label for="city">Search by city</label>
       <div class="search-row">
         <input id="city" aria-describedby="search-message" name="city" type="search" placeholder="e.g. Hyderabad">
-        <button type="submit">Search</button>
+        <button id="search-button" type="submit">Search</button>
       </div>
-      <p class="search-note" id="search-message" role="status">Search changes the city label. Weather values remain sample data.</p>
+      <p class="search-note" id="search-message" role="status">Loading weather for Hyderabad…</p>
     </form>
 
-    <section class="current-weather" aria-labelledby="current-city">
+    <section id="current-weather" hidden class="current-weather" aria-labelledby="current-city">
       <div class="weather-reading">
         <div>
           <p class="time-label" id="weather-time"></p>
@@ -44,18 +44,15 @@
       </dl>
     </section>
 
-    <aside class="weather-note" aria-label="Sample weather advice">
-      <strong>For the afternoon</strong>
-      <p>Wednesday looks rainy in this sample forecast. Pack an umbrella if you’re heading out.</p>
-    </aside>
-
-    <section aria-labelledby="forecast-title">
+    <section id="forecast-section" aria-labelledby="forecast-title" hidden>
       <header class="forecast-heading">
         <h2 id="forecast-title">The next 7 days</h2>
         <p id="forecast-units"></p>
       </header>
       <ul class="forecast-row" id="forecast-row" tabindex="0" aria-labelledby="forecast-title"></ul>
     </section>
+    <footer class="search-note">Weather data by <a href="https://open-meteo.com/">Open-Meteo</a>.</footer>
+    <noscript>Enable JavaScript to load the forecast.</noscript>
   </main>
 </body>
 </html>
